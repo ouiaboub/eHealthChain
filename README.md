@@ -380,6 +380,5 @@ npm install tailwindcss@^4 @tailwindcss/vite@^4 --save-dev
 
 ---
 
-## 👨‍💻 Auteur
-
-Projet 9 — Application de la Blockchain dans le e-Health
+## 👨‍💻 karim OUIABOUB
+Application de la Blockchain dans le e-Health
